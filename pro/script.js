@@ -593,7 +593,7 @@
         message,
         channels: {
           email: 'vinaygarg2004@gmail.com',
-          instagram: '@vg.vinay',
+          instagram: '@vgvines_',
           linkedin: 'in/vinay-garg-'
         }
       };
@@ -635,7 +635,7 @@
               _subject: `Portfolio Message from ${name}`,
               _template: 'table',
               LinkedIn: 'https://www.linkedin.com/in/vinay-garg-/',
-              Instagram: 'https://www.instagram.com/vg.vinay/'
+              Instagram: 'https://www.instagram.com/vgvines_/?__pwa=1'
             })
           });
           const fsData = await fsRes.json().catch(() => ({}));
