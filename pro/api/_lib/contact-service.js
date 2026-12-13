@@ -17,7 +17,7 @@ async function sendViaResend({ name, email, message }) {
         `New portfolio message for Vinay Garg (${RECIPIENT_EMAIL})`,
         `From: ${name} <${email}>`,
         `LinkedIn: https://www.linkedin.com/in/vinay-garg-/`,
-        `Instagram: https://www.instagram.com/vg.vinay/`,
+        `Instagram: https://www.instagram.com/vgvines_/?__pwa=1`,
         '',
         message
       ].join('\n')
@@ -39,7 +39,7 @@ async function sendViaWeb3Forms({ name, email, message }) {
       email,
       replyto: email,
       subject: `Portfolio Message from ${name}`,
-      message: `${message}\n\n---\nDelivered via Vinay Portfolio (${RECIPIENT_EMAIL} | LinkedIn: in/vinay-garg- | IG: @vg.vinay)`
+      message: `${message}\n\n---\nDelivered via Vinay Portfolio (${RECIPIENT_EMAIL} | LinkedIn: in/vinay-garg- | IG: @vgvines_)`
     })
   });
   const data = await res.json().catch(() => ({}));
